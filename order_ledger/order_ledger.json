@@ -82088,7 +82088,914 @@
    "side": "sell",
    "kind": "limit",
    "lots": 0.01
+  },
+  "XAUUSD.a:1h:squeeze_breakout:buy:1795744800000": {
+   "id": "XAUUSD.a:1h:squeeze_breakout:buy:1795744800000",
+   "tag": "DNX 864e478c9a",
+   "state": "cancelled",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "1h",
+    "side": "buy",
+    "kind": "limit",
+    "lots": 0.01,
+    "price": 3622.55,
+    "sl": 3578.61,
+    "tp": 3675.41,
+    "expiration_ms": 1795777200000
+   },
+   "ticket": 10553163,
+   "position": null,
+   "fill_price": null,
+   "close_price": null,
+   "outcome": null,
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1795748936526,
+     "sending",
+     ""
+    ],
+    [
+     1795748936843,
+     "placed",
+     "limit ticket 10553163"
+    ],
+    [
+     1795767321073,
+     "cancelled",
+     "TP1 reached before the entry filled - the move already happened - pending order cancelled"
+    ]
+   ],
+   "created_ms": 1795748936526,
+   "updated_ms": 1795767321073,
+   "symbol": "XAUUSD.a",
+   "tf": "1h",
+   "side": "buy",
+   "kind": "limit",
+   "lots": 0.01
+  },
+  "XAUUSD.a:30m:displacement_breakout:buy:1795993200000": {
+   "id": "XAUUSD.a:30m:displacement_breakout:buy:1795993200000",
+   "tag": "DNX dbaa99c342",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "30m",
+    "side": "buy",
+    "kind": "stop",
+    "lots": 0.01,
+    "price": 3696.08,
+    "sl": 3672.45,
+    "tp": 3726.99,
+    "expiration_ms": 1796005800000
+   },
+   "ticket": 10600873,
+   "position": 10600873,
+   "fill_price": 3696.54,
+   "close_price": 3672.37,
+   "outcome": "stop",
+   "r": -1.003,
+   "profit": -24.25,
+   "events": [
+    [
+     1795996069818,
+     "sending",
+     ""
+    ],
+    [
+     1795996070184,
+     "placed",
+     "stop ticket 10600873"
+    ],
+    [
+     1795999509599,
+     "filled",
+     "position 10600873"
+    ],
+    [
+     1795999525450,
+     "closed",
+     "stop at 3672.37"
+    ]
+   ],
+   "created_ms": 1795996069818,
+   "updated_ms": 1795999525450,
+   "symbol": "XAUUSD.a",
+   "tf": "30m",
+   "side": "buy",
+   "kind": "stop",
+   "lots": 0.01,
+   "r_net": -1.007,
+   "exit_ms": 1795999523253
+  },
+  "XAUUSD.a:30m:bos_retest_pullback:buy:1795998600000": {
+   "id": "XAUUSD.a:30m:bos_retest_pullback:buy:1795998600000",
+   "tag": "DNX 90d77cfb98",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "30m",
+    "side": "buy",
+    "kind": "limit",
+    "lots": 0.01,
+    "price": 3690.24,
+    "sl": 3665.19,
+    "tp": 3740.34,
+    "expiration_ms": 1796022000000
+   },
+   "ticket": 10602406,
+   "position": 10602406,
+   "fill_price": 3690.17,
+   "close_price": 3664.92,
+   "outcome": "stop",
+   "r": -1.011,
+   "profit": -25.33,
+   "events": [
+    [
+     1796000714241,
+     "sending",
+     ""
+    ],
+    [
+     1796000714579,
+     "placed",
+     "limit ticket 10602406"
+    ],
+    [
+     1796000733785,
+     "filled",
+     "position 10602406"
+    ],
+    [
+     1796004148987,
+     "closed",
+     "stop at 3664.92"
+    ]
+   ],
+   "created_ms": 1796000714241,
+   "updated_ms": 1796004148987,
+   "symbol": "XAUUSD.a",
+   "tf": "30m",
+   "side": "buy",
+   "kind": "limit",
+   "lots": 0.01,
+   "r_net": -1.014,
+   "exit_ms": 1796004147250
+  },
+  "XAUUSD.a:15m:false_break:buy:1796011200000": {
+   "id": "XAUUSD.a:15m:false_break:buy:1796011200000",
+   "tag": "DNX 0f1b187106",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "buy",
+    "kind": "limit",
+    "lots": 0.01,
+    "price": 3669.94,
+    "sl": 3652.49,
+    "tp": 3704.84,
+    "expiration_ms": 1796021100000
+   },
+   "ticket": 10605751,
+   "position": 10605751,
+   "fill_price": 3669.64,
+   "close_price": 3652.49,
+   "outcome": "stop",
+   "r": -1.0,
+   "profit": -17.23,
+   "events": [
+    [
+     1796013956512,
+     "sending",
+     ""
+    ],
+    [
+     1796013957567,
+     "placed",
+     "limit ticket 10605751"
+    ],
+    [
+     1796015451332,
+     "filled",
+     "position 10605751"
+    ],
+    [
+     1796026033687,
+     "closed",
+     "stop at 3652.49"
+    ]
+   ],
+   "created_ms": 1796013956512,
+   "updated_ms": 1796026033687,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "buy",
+   "kind": "limit",
+   "lots": 0.01,
+   "r_net": -1.005,
+   "exit_ms": 1796016641254
+  },
+  "XAUUSD.a:15m:pattern_break:sell:1796024700000": {
+   "id": "XAUUSD.a:15m:pattern_break:sell:1796024700000",
+   "tag": "DNX 315b40be76",
+   "state": "cancelled",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "sell",
+    "kind": "stop",
+    "lots": 0.01,
+    "price": 3646.63,
+    "sl": 3681.03,
+    "tp": 3577.84,
+    "expiration_ms": 1796043600000
+   },
+   "ticket": 10610220,
+   "position": null,
+   "fill_price": null,
+   "close_price": null,
+   "outcome": null,
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796026040301,
+     "sending",
+     ""
+    ],
+    [
+     1796026040694,
+     "placed",
+     "stop ticket 10610220"
+    ],
+    [
+     1796030104661,
+     "cancelled",
+     "invalidated on the closed bar - flip at 3646.44 (score 75) sits only 1% of the way to TP1 (blocks below 50%)"
+    ]
+   ],
+   "created_ms": 1796026040301,
+   "updated_ms": 1796030104661,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "sell",
+   "kind": "stop",
+   "lots": 0.01
+  },
+  "XAUUSD.a:30m:fibonacci_pullback:buy:1796027400000": {
+   "id": "XAUUSD.a:30m:fibonacci_pullback:buy:1796027400000",
+   "tag": "DNX 2434fc224b",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "30m",
+    "side": "buy",
+    "kind": "market",
+    "lots": 0.01,
+    "price": 0.0,
+    "sl": 3611.89,
+    "tp": 3704.69,
+    "expiration_ms": 0
+   },
+   "ticket": 10612343,
+   "position": 10612343,
+   "fill_price": 3652.2,
+   "close_price": null,
+   "outcome": "unknown",
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796032814252,
+     "sending",
+     ""
+    ],
+    [
+     1796032815128,
+     "placed",
+     "market ticket 10612343"
+    ],
+    [
+     1796032817712,
+     "filled",
+     "position 10612343"
+    ],
+    [
+     1796295377789,
+     "closed",
+     "position gone; its close is older than the 3-day deal history, so price and result are unknown"
+    ]
+   ],
+   "created_ms": 1796032814252,
+   "updated_ms": 1796295377789,
+   "symbol": "XAUUSD.a",
+   "tf": "30m",
+   "side": "buy",
+   "kind": "market",
+   "lots": 0.01
+  },
+  "XAUUSD.a:15m:pattern_break:buy:1796032800000": {
+   "id": "XAUUSD.a:15m:pattern_break:buy:1796032800000",
+   "tag": "DNX 67a83cae85",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "buy",
+    "kind": "stop",
+    "lots": 0.01,
+    "price": 3664.69,
+    "sl": 3644.98,
+    "tp": 3691.26,
+    "expiration_ms": 1796051700000
+   },
+   "ticket": 10612759,
+   "position": 10612759,
+   "fill_price": 3664.8,
+   "close_price": null,
+   "outcome": "unknown",
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796035501656,
+     "sending",
+     ""
+    ],
+    [
+     1796035501971,
+     "placed",
+     "stop ticket 10612759"
+    ],
+    [
+     1796036477839,
+     "filled",
+     "position 10612759"
+    ],
+    [
+     1796343016803,
+     "closed",
+     "position gone; its close is older than the 3-day deal history, so price and result are unknown"
+    ]
+   ],
+   "created_ms": 1796035501656,
+   "updated_ms": 1796343016803,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "buy",
+   "kind": "stop",
+   "lots": 0.01
+  },
+  "XAUUSD.a:15m:pattern_break:sell:1796074200000": {
+   "id": "XAUUSD.a:15m:pattern_break:sell:1796074200000",
+   "tag": "DNX b3b92e39e9",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "sell",
+    "kind": "limit",
+    "lots": 0.01,
+    "price": 3625.04,
+    "sl": 3649.48,
+    "tp": 3576.15,
+    "expiration_ms": 1796093100000
+   },
+   "ticket": 10649085,
+   "position": 10649085,
+   "fill_price": 3625.07,
+   "close_price": 3599.46,
+   "outcome": "trail",
+   "r": 1.049,
+   "profit": 25.53,
+   "events": [
+    [
+     1796083201682,
+     "sending",
+     ""
+    ],
+    [
+     1796083201981,
+     "placed",
+     "limit ticket 10649085"
+    ],
+    [
+     1796087436387,
+     "filled",
+     "position 10649085"
+    ],
+    [
+     1796088462565,
+     "filled",
+     "stop -> 3606.76"
+    ],
+    [
+     1796088601324,
+     "filled",
+     "stop -> 3599.46"
+    ],
+    [
+     1796088787946,
+     "closed",
+     "trail at 3599.46"
+    ]
+   ],
+   "created_ms": 1796083201682,
+   "updated_ms": 1796088787946,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "sell",
+   "kind": "limit",
+   "lots": 0.01,
+   "r_net": 1.046,
+   "exit_ms": 1796088786856
+  },
+  "XAUUSD.a:4h:double_top_bottom:sell:1796076000000": {
+   "id": "XAUUSD.a:4h:double_top_bottom:sell:1796076000000",
+   "tag": "DNX 20b6e255ab",
+   "state": "cancelled",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "4h",
+    "side": "sell",
+    "kind": "stop",
+    "lots": 0.01,
+    "price": 3591.07,
+    "sl": 3722.7,
+    "tp": 3327.82,
+    "expiration_ms": 1796306400000
+   },
+   "ticket": 10658579,
+   "position": null,
+   "fill_price": null,
+   "close_price": null,
+   "outcome": null,
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796107528536,
+     "sending",
+     ""
+    ],
+    [
+     1796107528922,
+     "placed",
+     "stop ticket 10658579"
+    ],
+    [
+     1796119225215,
+     "cancelled",
+     "invalidated on the closed bar - confidence 47 below the 50 floor after 1 warning(s)"
+    ]
+   ],
+   "created_ms": 1796107528536,
+   "updated_ms": 1796119225215,
+   "symbol": "XAUUSD.a",
+   "tf": "4h",
+   "side": "sell",
+   "kind": "stop",
+   "lots": 0.01
+  },
+  "XAUUSD.a:15m:range_edge_fade:sell:1796118300000": {
+   "id": "XAUUSD.a:15m:range_edge_fade:sell:1796118300000",
+   "tag": "DNX e0473bba1d",
+   "state": "cancelled",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "sell",
+    "kind": "stop",
+    "lots": 0.01,
+    "price": 3646.12,
+    "sl": 3659.29,
+    "tp": 3593.86,
+    "expiration_ms": 1796128200000
+   },
+   "ticket": 10663438,
+   "position": null,
+   "fill_price": null,
+   "close_price": null,
+   "outcome": null,
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796120101659,
+     "sending",
+     ""
+    ],
+    [
+     1796120101972,
+     "placed",
+     "stop ticket 10663438"
+    ],
+    [
+     1796121930560,
+     "cancelled",
+     "invalidated on the closed bar - flip at 3645.52 (score 100) sits only 4% of the way to TP1 (blocks below 50%)"
+    ]
+   ],
+   "created_ms": 1796120101659,
+   "updated_ms": 1796121930560,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "sell",
+   "kind": "stop",
+   "lots": 0.01
+  },
+  "XAUUSD.a:15m:false_break:sell:1796157900000": {
+   "id": "XAUUSD.a:15m:false_break:sell:1796157900000",
+   "tag": "DNX e91460060e",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "sell",
+    "kind": "market",
+    "lots": 0.01,
+    "price": 0.0,
+    "sl": 3622.44,
+    "tp": 3585.16,
+    "expiration_ms": 0
+   },
+   "ticket": 10687844,
+   "position": 10687844,
+   "fill_price": 3609.9,
+   "close_price": 3600.51,
+   "outcome": "trail",
+   "r": 0.749,
+   "profit": 9.65,
+   "events": [
+    [
+     1796158803385,
+     "sending",
+     ""
+    ],
+    [
+     1796158803685,
+     "placed",
+     "market ticket 10687844"
+    ],
+    [
+     1796158806019,
+     "filled",
+     "position 10687844"
+    ],
+    [
+     1796168639097,
+     "filled",
+     "stop -> 3600.5"
+    ],
+    [
+     1796169654397,
+     "closed",
+     "trail at 3600.51"
+    ]
+   ],
+   "created_ms": 1796158803385,
+   "updated_ms": 1796169654397,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "sell",
+   "kind": "market",
+   "lots": 0.01,
+   "r_net": 0.77,
+   "exit_ms": 1796169652251
+  },
+  "XAUUSD.a:30m:false_break:sell:1796157000000": {
+   "id": "XAUUSD.a:30m:false_break:sell:1796157000000",
+   "tag": "DNX 47cb869029",
+   "state": "cancelled",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "30m",
+    "side": "sell",
+    "kind": "limit",
+    "lots": 0.01,
+    "price": 3610.01,
+    "sl": 3628.62,
+    "tp": 3572.79,
+    "expiration_ms": 1796176800000
+   },
+   "ticket": 10689903,
+   "position": null,
+   "fill_price": null,
+   "close_price": null,
+   "outcome": null,
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796169669451,
+     "sending",
+     ""
+    ],
+    [
+     1796169669834,
+     "placed",
+     "limit ticket 10689903"
+    ],
+    [
+     1796171475662,
+     "cancelled",
+     "invalidated on the closed bar - confidence 41 below the 50 floor after 2 warning(s)"
+    ]
+   ],
+   "created_ms": 1796169669451,
+   "updated_ms": 1796171475662,
+   "symbol": "XAUUSD.a",
+   "tf": "30m",
+   "side": "sell",
+   "kind": "limit",
+   "lots": 0.01
+  },
+  "XAUUSD.a:15m:displacement_breakout:sell:1796171400000": {
+   "id": "XAUUSD.a:15m:displacement_breakout:sell:1796171400000",
+   "tag": "DNX ea716b018d",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "sell",
+    "kind": "market",
+    "lots": 0.01,
+    "price": 0.0,
+    "sl": 3596.73,
+    "tp": 3563.34,
+    "expiration_ms": 0
+   },
+   "ticket": 10690860,
+   "position": 10690860,
+   "fill_price": 3586.3,
+   "close_price": 3578.48,
+   "outcome": "trail",
+   "r": 0.75,
+   "profit": 7.74,
+   "events": [
+    [
+     1796172315815,
+     "sending",
+     ""
+    ],
+    [
+     1796172316122,
+     "placed",
+     "market ticket 10690860"
+    ],
+    [
+     1796172318478,
+     "filled",
+     "position 10690860"
+    ],
+    [
+     1796177518618,
+     "filled",
+     "stop -> 3578.48"
+    ],
+    [
+     1796177765241,
+     "closed",
+     "trail at 3578.48"
+    ]
+   ],
+   "created_ms": 1796172315815,
+   "updated_ms": 1796177765241,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "sell",
+   "kind": "market",
+   "lots": 0.01,
+   "r_net": 0.742,
+   "exit_ms": 1796177764655
+  },
+  "XAUUSD.a:30m:fvg_ob_breakout:sell:1796171400000": {
+   "id": "XAUUSD.a:30m:fvg_ob_breakout:sell:1796171400000",
+   "tag": "DNX 0301d7818d",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "30m",
+    "side": "sell",
+    "kind": "market",
+    "lots": 0.01,
+    "price": 0.0,
+    "sl": 3612.64,
+    "tp": 3536.47,
+    "expiration_ms": 0
+   },
+   "ticket": 10691326,
+   "position": 10691326,
+   "fill_price": 3586.27,
+   "close_price": 3612.66,
+   "outcome": "stop",
+   "r": -1.001,
+   "profit": -26.47,
+   "events": [
+    [
+     1796173280425,
+     "sending",
+     ""
+    ],
+    [
+     1796173280762,
+     "placed",
+     "market ticket 10691326"
+    ],
+    [
+     1796173282996,
+     "filled",
+     "position 10691326"
+    ],
+    [
+     1796192371498,
+     "closed",
+     "stop at 3612.66"
+    ]
+   ],
+   "created_ms": 1796173280425,
+   "updated_ms": 1796192371498,
+   "symbol": "XAUUSD.a",
+   "tf": "30m",
+   "side": "sell",
+   "kind": "market",
+   "lots": 0.01,
+   "r_net": -1.004,
+   "exit_ms": 1796189200075
+  },
+  "XAUUSD.a:4h:bos_retest_pullback:sell:1796133600000": {
+   "id": "XAUUSD.a:4h:bos_retest_pullback:sell:1796133600000",
+   "tag": "DNX ebd7d5e246",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "4h",
+    "side": "sell",
+    "kind": "limit",
+    "lots": 0.01,
+    "price": 3597.21,
+    "sl": 3659.36,
+    "tp": 3472.91,
+    "expiration_ms": 1796320800000
+   },
+   "ticket": 10692634,
+   "position": 10692634,
+   "fill_price": 3597.25,
+   "close_price": null,
+   "outcome": "unknown",
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796176900032,
+     "sending",
+     ""
+    ],
+    [
+     1796176900358,
+     "placed",
+     "limit ticket 10692634"
+    ],
+    [
+     1796184990886,
+     "filled",
+     "position 10692634"
+    ],
+    [
+     1796788839443,
+     "closed",
+     "position gone; its close is older than the 3-day deal history, so price and result are unknown"
+    ]
+   ],
+   "created_ms": 1796176900032,
+   "updated_ms": 1796788839443,
+   "symbol": "XAUUSD.a",
+   "tf": "4h",
+   "side": "sell",
+   "kind": "limit",
+   "lots": 0.01
+  },
+  "XAUUSD.a:15m:false_break:sell:1796179500000": {
+   "id": "XAUUSD.a:15m:false_break:sell:1796179500000",
+   "tag": "DNX 4d115d2fa3",
+   "state": "closed",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "15m",
+    "side": "sell",
+    "kind": "market",
+    "lots": 0.01,
+    "price": 0.0,
+    "sl": 3590.93,
+    "tp": 3547.91,
+    "expiration_ms": 0
+   },
+   "ticket": 10694889,
+   "position": 10694889,
+   "fill_price": 3578.7,
+   "close_price": 3591.02,
+   "outcome": "stop",
+   "r": -1.007,
+   "profit": -12.4,
+   "events": [
+    [
+     1796182203677,
+     "sending",
+     ""
+    ],
+    [
+     1796182203977,
+     "placed",
+     "market ticket 10694889"
+    ],
+    [
+     1796182206454,
+     "filled",
+     "position 10694889"
+    ],
+    [
+     1796184078624,
+     "closed",
+     "stop at 3591.02"
+    ]
+   ],
+   "created_ms": 1796182203677,
+   "updated_ms": 1796184078624,
+   "symbol": "XAUUSD.a",
+   "tf": "15m",
+   "side": "sell",
+   "kind": "market",
+   "lots": 0.01,
+   "r_net": -1.014,
+   "exit_ms": 1796184076856
+  },
+  "XAUUSD.a:1h:liquidity_sweep_breakout:buy:1796198400000": {
+   "id": "XAUUSD.a:1h:liquidity_sweep_breakout:buy:1796198400000",
+   "tag": "DNX 859fda187c",
+   "state": "expired",
+   "attempts": 1,
+   "request": {
+    "symbol": "XAUUSD.a",
+    "tf": "1h",
+    "side": "buy",
+    "kind": "limit",
+    "lots": 0.01,
+    "price": 3624.79,
+    "sl": 3597.96,
+    "tp": 3677.84,
+    "expiration_ms": 1796245200000
+   },
+   "ticket": 10707234,
+   "position": null,
+   "fill_price": null,
+   "close_price": null,
+   "outcome": null,
+   "r": null,
+   "profit": null,
+   "events": [
+    [
+     1796212923417,
+     "sending",
+     ""
+    ],
+    [
+     1796212923791,
+     "placed",
+     "limit ticket 10707234"
+    ],
+    [
+     1796283424896,
+     "expired",
+     "no longer at the broker (expired)"
+    ]
+   ],
+   "created_ms": 1796212923417,
+   "updated_ms": 1796283424896,
+   "symbol": "XAUUSD.a",
+   "tf": "1h",
+   "side": "buy",
+   "kind": "limit",
+   "lots": 0.01
   }
  },
- "saved_ms": 1795734052361
+ "saved_ms": 1796788839443
 }

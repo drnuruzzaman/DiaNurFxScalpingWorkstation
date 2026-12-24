@@ -4,7 +4,7 @@
    {
     "id": "tmwah4mth",
     "symbol": "XAUUSD.a",
-    "tf": "15m"
+    "tf": "1h"
    }
   ],
   "dianur.activeTab": "tmwah4mth",
@@ -29,7 +29,7 @@
    "volume": false,
    "zigzag": false,
    "fib": false,
-   "events": true,
+   "events": false,
    "engulfing": false
   },
   "dianur.layout": {
@@ -44,7 +44,7 @@
   "dianur.watchlist": [
    "XAUUSD.a"
   ],
-  "dianur.theme": "glossy",
+  "dianur.theme": "midnight",
   "dianur.snapPanels.v2": [
    "gauge",
    "trend",
@@ -53,7 +53,7 @@
    "signal"
   ],
   "dianur.panels": {
-   "left": false,
+   "left": true,
    "right": true,
    "bottom": false
   },
@@ -471,5 +471,5 @@
   "dianur.lab.dockH": 374,
   "dianur.lab.cone": false
  },
- "saved_ms": 1795733822301
+ "saved_ms": 1797416294534
 }
